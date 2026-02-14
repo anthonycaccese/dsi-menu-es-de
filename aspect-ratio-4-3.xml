@@ -1,0 +1,163 @@
+<!-- 
+4:3 aspect ratio
+based on 640x480
+-->
+<theme>
+
+   <!--
+   ///
+   All Views
+   ///
+   -->
+   <view name="system,gamelist">
+      <clock name="clock">
+         <pos>0.03125 0.0666667</pos><!-- 20 32 -->
+         <fontSize>0.0395833</fontSize><!-- 19 -->
+      </clock>
+      <systemstatus name="system-status">
+         <pos>0.96875 0.0666667</pos><!-- 620 32 -->
+         <entrySpacing>0.0125</entrySpacing><!-- 8 -->
+         <height>0.05</height><!-- 24 -->
+         <textRelativeScale>0.7916667</textRelativeScale><!-- 19 -->
+      </systemstatus>
+      <image name="
+         border-left-dark,
+         border-right-dark
+         ">
+         <size>0.0015625 1</size><!-- 1 100% -->
+      </image>
+      <image name="
+         border-left-light,
+         border-right-light
+         ">
+         <size>0.00625 1</size><!-- 4 100% -->
+      </image>
+      <image name="border-left-dark">
+         <pos>0 0</pos><!-- 0 0 -->
+      </image>
+      <image name="border-left-light">
+         <pos>0.0015625 0</pos><!-- 1 0 -->
+      </image>
+      <image name="border-right-light">
+         <pos>0.9984375 0</pos><!-- 639 0 -->
+      </image>
+      <image name="border-right-dark">
+         <pos>1 0</pos><!-- 640 0 -->
+      </image>
+      <carousel name="
+         system-carousel
+         gamelist-carousel
+         ">
+         <pos>0 0.609375</pos><!-- 0 292.5 -->
+         <size>1 0.3229167</size><!-- 100% 155 -->
+         <maxItemCount>4.25</maxItemCount>
+         <itemSize>0.2421875 0.3229167</itemSize><!-- 155 155 -->
+         <selectedItemMargins>0.0175 .0175</selectedItemMargins>
+         <fontSize>0.0333333</fontSize><!-- 16 -->
+         <lineSpacing>1</lineSpacing>
+      </carousel>
+      <image name="carousel-selector">
+         <pos>0.5 0.646875</pos><!-- 0 309.5 -->
+         <size>0.25 0.4166667</size><!-- 160 200 -->
+      </image>
+      <image name="
+         helpsystem-bottom-left-background,
+         helpsystem-bottom-right-background
+         ">
+         <size>0.275 0.1145833</size><!-- 176 55 -->
+      </image>
+      <helpsystem name="
+         helpsystem-carousel-selector,
+         helpsystem-bottom-left,
+         helpsystem-bottom-right
+         ">
+         <entryRelativeScale>0.7</entryRelativeScale>
+         <iconTextSpacing>0.009375</iconTextSpacing><!-- 6 -->
+      </helpsystem>
+      <helpsystem name="helpsystem-carousel-selector">
+         <pos>0.5 0.8</pos><!-- 50% 384 -->
+         <fontSize>0.05</fontSize><!-- 24 -->
+      </helpsystem>
+      <helpsystem name="
+         helpsystem-bottom-left,
+         helpsystem-bottom-right
+         ">
+         <fontSize>0.0416667</fontSize><!-- 18 -->
+         <entryRelativeScale>0.65</entryRelativeScale>
+      </helpsystem>
+      <helpsystem name="helpsystem-bottom-left">
+         <pos>0.1375 0.9479167</pos><!-- 88 455 -->
+      </helpsystem>
+      <helpsystem name="helpsystem-bottom-right">
+         <pos>0.86875 0.9479167</pos><!-- 556 455 -->
+      </helpsystem>
+   </view>
+
+   <!--
+   ///
+   System View
+   ///
+   -->
+   <view name="system">
+      <text name="system-name">
+         <pos>0.5 0.25</pos><!-- 50% 120 -->
+         <size>0.625 0</size><!-- 400 100 -->
+         <fontSize>0.0666667</fontSize><!-- 32 -->
+         <lineSpacing>1</lineSpacing>
+      </text>
+      <text name="system-game-count">
+         <pos>0.5 0.9375</pos><!-- 50% 450 -->
+         <size>0.3 0</size><!-- 400 100 -->
+         <fontSize>0.0333333</fontSize><!-- 16 -->
+      </text>
+      <image name="test-system-carousel-art">
+         <origin>0.5 0.5</origin>
+         <pos>0.5 0.609375</pos><!-- 0 292.5 -->
+         <maxSize>0.109375 0.1458333</maxSize><!-- 70 70 -->
+         <path>./_inc/systems/icons/${system.theme}.png</path>
+         <default>./_inc/images/carousel-system-item-default.png</default>
+         <zIndex>11</zIndex>
+         <visible>${testing}</visible>
+      </image>
+   </view>
+
+   <!--
+   ///
+   Gamelist View
+   ///
+   -->
+   <view name="gamelist">
+      <video name="game-video">
+         <pos>0.5 0.609375</pos><!-- 50% 292.5 -->
+         <cropSize>0.1875 0.25</cropSize><!-- 120 120 -->
+      </video>
+      <image name="game-art">
+         <pos>0.5 0.1458333</pos><!-- 50% 70 -->
+         <maxSize>0.390625 0.1458333</maxSize><!-- 250 70 -->
+      </image>
+      <image name="game-name-background">
+         <pos>0.5 0.4791667</pos><!-- 50% 220 -->
+         <size>0.928125 0.1979167</size><!-- 594 95 -->
+      </image>
+      <text name="game-name">
+         <pos>0.5 0.3458333</pos><!-- 50% 166 -->
+         <size>0.7 0.0416667</size><!-- 448 20 -->
+         <fontSize>0.0416667</fontSize><!-- 20 -->
+      </text>
+      <badges name="game-badges">
+         <pos>0.5 0.9270833</pos><!-- 50% 445 -->
+         <size>0.4 0.0816667</size><!-- 448 20 -->
+         <itemMargin>0.0125 0.0125</itemMargin><!-- 8 -->
+      </badges>
+      <image name="test-game-carousel-art">
+         <origin>0.5 0.5</origin>
+         <pos>0.5 0.609375</pos><!-- 0 292.5 -->
+         <maxSize>0.125 0.1666667</maxSize><!-- 80 80 -->
+         <imageType>cover</imageType>
+         <default>./_inc/images/carousel-gamelist-item-default.png</default>
+         <zIndex>11</zIndex>
+         <visible>${testing}</visible>
+      </image>
+   </view>
+
+</theme>

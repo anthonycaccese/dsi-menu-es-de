@@ -1,0 +1,316 @@
+<!--
+theme name:    DSi Menu Interpreted
+author:        Anthony Caccese
+license:       creative commons CC-BY-NC-SA
+https://github.com/anthonycaccese/dsi-menu-interpreted-es-de
+-->
+<theme>
+
+   <!--
+   ///
+   System Metadata
+   ///
+   -->
+   <include>./_inc/systems/_metadata-global/_default.xml</include>
+   <include>./_inc/systems/_metadata-global/${system.theme}.xml</include>
+   <include>./_inc/systems/_metadata-custom/${system.theme}.xml</include>
+
+   <!--
+   ///
+   Variables
+   ///
+   -->
+   <variables>
+      <fontLight>./_inc/fonts/FOT-NewRodin Pro L.otf</fontLight>
+      <fontRegular>./_inc/fonts/FOT-NewRodin Pro DB.otf</fontRegular>
+      <fontBold>./_inc/fonts/FOT-NewRodin Pro B.otf</fontBold>
+      <spacerImage>./_inc/images/space.png</spacerImage>
+      <testing>true</testing>
+   </variables>
+
+   <!--
+   ///
+   All Views
+   ///
+   -->
+   <view name="system,gamelist">
+      <!-- Start: menu styling resets -->
+      <helpsystem name="help-menu-view">
+         <scope>menu</scope>
+         <origin>0.5 1</origin>
+         <pos>0.5 0.9875</pos>
+         <iconColor>cccccc</iconColor>
+         <textColor>cccccc</textColor>
+         <backgroundColor>181818</backgroundColor>
+         <backgroundHorizontalPadding>0.01 0.01</backgroundHorizontalPadding>
+         <backgroundVerticalPadding>0.015 0.02</backgroundVerticalPadding>
+         <backgroundCornerRadius>0.005</backgroundCornerRadius>
+         <entryRelativeScale>0.9</entryRelativeScale>
+      </helpsystem>
+      <!-- End: menu styling resets -->
+      <image name="background">
+         <origin>0 0</origin>
+         <pos>0 0</pos>
+         <size>1 1</size>
+         <path>./_inc/images/background.png</path>
+         <tile>true</tile>
+         <zIndex>0</zIndex>
+      </image>
+      <clock name="clock">
+         <origin>0 0.5</origin>
+         <fontPath>${fontRegular}</fontPath>
+         <color>414141</color>
+      </clock>
+      <systemstatus name="system-status">
+         <origin>1 0.5</origin>
+         <fontPath>${fontRegular}</fontPath>
+         <customIcon icon="icon_bluetooth">./_inc/images/icon-bluetooth.svg</customIcon>
+         <customIcon icon="icon_wifi">./_inc/images/icon-wifi.svg</customIcon>
+         <customIcon icon="icon_cellular">./_inc/images/icon-cellular.svg</customIcon>
+         <customIcon icon="icon_battery_charging">./_inc/images/icon-battery-charging.svg</customIcon>
+         <customIcon icon="icon_battery_full">./_inc/images/icon-battery-full.svg</customIcon>
+         <customIcon icon="icon_battery_high">./_inc/images/icon-battery-high.svg</customIcon>
+         <customIcon icon="icon_battery_medium">./_inc/images/icon-battery-medium.svg</customIcon>
+         <customIcon icon="icon_battery_low">./_inc/images/icon-battery-low.svg</customIcon>
+         <!--<color>414141</color>-->
+         <entries>all</entries>
+      </systemstatus>
+      <!--<helpsystem name="help-system-view,help-gamelist-view">
+         <scope>view</scope>
+         <iconColor>${helpIconColor}</iconColor>
+         <textColor>${helpTextColor}</textColor>
+         <backgroundColor>${helpBackgroundColor}</backgroundColor>
+         <backgroundCornerRadius>0.01</backgroundCornerRadius>
+         <entryRelativeScale>0.7</entryRelativeScale>
+      </helpsystem>-->
+      <image name="
+         border-left-dark,
+         border-left-light,
+         border-right-light,
+         border-right-dark
+         ">
+         <path>./_inc/images/space.png</path>
+         <tile>true</tile>
+         <zIndex>1</zIndex>
+      </image>
+      <image name="
+         border-left-dark,
+         border-right-dark
+         ">
+         <color>D8D8D8</color>
+      </image>
+      <image name="
+         border-left-light,
+         border-right-light
+         ">
+         <color>E8E8E8</color>
+      </image>
+      <image name="
+         border-left-dark,
+         border-left-light
+         ">
+         <origin>0 0</origin>
+      </image>
+      <image name="
+         border-right-dark,
+         border-right-light
+         ">
+         <origin>1 0</origin>
+      </image>
+      <carousel name="
+         system-carousel
+         gamelist-carousel
+         ">
+         <origin>0 0.5</origin>
+         <color>00000000</color>
+         <itemScale>1</itemScale>
+         <unfocusedItemOpacity>1</unfocusedItemOpacity>
+         <fastScrolling>true</fastScrolling>
+         <fontPath>${fontRegular}</fontPath>
+         <systemNameSuffix>false</systemNameSuffix>
+         <textColor>ffffff</textColor>
+         <textBackgroundColor>384138</textBackgroundColor>
+         <zIndex>10</zIndex>
+      </carousel>
+      <image name="carousel-selector">
+         <origin>0.5 0.5</origin>
+         <path>./_inc/images/carousel-item-selector.png</path>
+         <zIndex>12</zIndex>
+      </image>
+      <helpsystem name="helpsystem-carousel-selector">
+         <origin>0.5 0.5</origin>
+         <fontPath>${fontRegular}</fontPath>
+         <iconColor>ffffffee</iconColor>
+         <textColor>ffffffee</textColor>
+         <letterCase>capitalize</letterCase>
+         <entries>a</entries>
+         <scope>view</scope>
+      </helpsystem>
+      <image name="
+         helpsystem-bottom-left-background,
+         helpsystem-bottom-right-background
+         ">
+         <color>ffffff99</color>
+         <zIndex>2</zIndex>
+         <stationary>always</stationary>
+      </image>
+      <image name="helpsystem-bottom-left-background">
+         <origin>0 1</origin>
+         <pos>0 1</pos>
+         <path>./_inc/images/helpsystem-bottom-left-background.svg</path>
+      </image>
+      <image name="helpsystem-bottom-right-background">
+         <origin>1 1</origin>
+         <pos>1 1</pos>
+         <path>./_inc/images/helpsystem-bottom-right-background.svg</path>
+      </image>
+      <helpsystem name="
+         helpsystem-bottom-left,
+         helpsystem-bottom-right
+         ">
+         <fontPath>${fontRegular}</fontPath>
+         <iconColor>414141</iconColor>
+         <textColor>414141</textColor>
+         <letterCase>capitalize</letterCase>
+         <scope>view</scope>
+      </helpsystem>
+      <helpsystem name="helpsystem-bottom-left">
+         <origin>0.5 0.5</origin>
+      </helpsystem>
+      <helpsystem name="helpsystem-bottom-right">
+         <origin>0.5 0.5</origin>
+         <entryLayout>textFirst</entryLayout>
+      </helpsystem>
+   </view>
+
+   <!--
+   ///
+   System View
+   ///
+   -->
+   <view name="system">
+      <text name="system-name">
+         <origin>0.5 0.5</origin>
+         <text>${systemName}</text>
+         <fontPath>${fontBold}</fontPath>
+         <horizontalAlignment>center</horizontalAlignment>
+         <color>414141</color>
+         <zIndex>10</zIndex>
+      </text>
+      <carousel name="system-carousel">
+         <staticImage>./_inc/images/carousel-system-item-background.png</staticImage>
+      </carousel>
+      <text name="system-game-count">
+         <origin>0.5 0.5</origin>
+         <systemdata>gamecountGames</systemdata>
+         <fontPath>${fontRegular}</fontPath>
+         <horizontalAlignment>center</horizontalAlignment>
+         <color>414141aa</color>
+         <zIndex>10</zIndex>
+      </text>
+      <helpsystem name="helpsystem-bottom-left">
+         <entries>start</entries>
+      </helpsystem>
+      <helpsystem name="helpsystem-bottom-right">
+         <entries>x</entries>
+      </helpsystem>
+   </view>
+
+   <!--
+   ///
+   Gamelist View
+   ///
+   -->
+   <view name="gamelist">
+      <video name="game-video">
+         <origin>0.5 0.5</origin>
+         <delay>2</delay>
+         <imageType>none</imageType>
+         <cropSize>0.140625 0.1875</cropSize><!-- 90 90 -->
+         <fadeInType>transparent</fadeInType>
+         <iterationCount>1</iterationCount>
+         <zIndex>11</zIndex>
+      </video>
+      <image name="game-art">
+         <origin>0.5 0.5</origin>
+         <imageType>marquee</imageType>
+         <zIndex>10</zIndex>
+      </image>
+      <image name="game-name-background">
+         <origin>0.5 1</origin>
+         <path>./_inc/images/gamelist-game-name-background.png</path>
+         <stationary>withinView</stationary>
+         <zIndex>12</zIndex>
+      </image>
+      <text name="game-name">
+         <origin>0.5 0.5</origin>
+         <metadata>name</metadata>
+         <systemNameSuffix>false</systemNameSuffix>
+         <fontPath>${fontRegular}</fontPath>
+         <color>414141</color>
+         <container>true</container>
+         <containerType>horizontal</containerType>
+         <horizontalAlignment>center</horizontalAlignment>
+         <zIndex>13</zIndex>
+      </text>
+      <carousel name="gamelist-carousel">
+         <defaultImage>./_inc/images/carousel-gamelist-item-background.png</defaultImage>
+         <!--<imageType>cover,screenshot</imageType>-->
+         <imageType>none</imageType>
+      </carousel>
+      <helpsystem name="helpsystem-bottom-left">
+         <entries>back</entries>
+      </helpsystem>
+      <helpsystem name="helpsystem-bottom-right">
+         <entries>x</entries>
+      </helpsystem>
+      <badges name="game-badges">
+         <origin>0.5 0.5</origin>
+         <horizontalAlignment>center</horizontalAlignment>
+         <lines>1</lines>
+         <slots>collection,folder,favorite,completed,manual</slots>
+      </badges>
+   </view>
+
+   <!--
+   ///
+   Aspect Ratios
+   ///
+   -->
+   <aspectRatio name="4:3">
+      <include>./aspect-ratio-4-3.xml</include>
+   </aspectRatio>
+   <aspectRatio name="5:3_vertical">
+      <include>./aspect-ratio-5-3-vert.xml</include>
+   </aspectRatio>
+
+   <!--
+   ///
+   Sounds
+   ///
+   -->
+   <view name="all">
+      <sound name="systembrowse">
+         <path>./_inc/sounds/systembrowse.wav</path>
+      </sound>
+      <sound name="quicksysselect">
+         <path>./_inc/sounds/quicksysselect.wav</path>
+      </sound>
+      <sound name="select">
+         <path>./_inc/sounds/select.wav</path>
+      </sound>
+      <sound name="back">
+         <path>./_inc/sounds/back.wav</path>
+      </sound>
+      <sound name="scroll">
+         <path>./_inc/sounds/scroll.wav</path>
+      </sound>
+      <sound name="favorite">
+         <path>./_inc/sounds/favorite.wav</path>
+      </sound>
+      <sound name="launch">
+         <path>./_inc/sounds/launch.wav</path>
+      </sound>
+   </view>
+
+</theme>

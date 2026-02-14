@@ -1,0 +1,78 @@
+<!-- 
+5:3_vertical aspect ratio
+based on 288x480
+-->
+<theme>
+
+   <!--
+   ///
+   All Views
+   ///
+   -->
+   <view name="system,gamelist">
+      <!-- Start: Testing Elements -->
+      <image name="temp-top-screen">
+         <pos>0 0</pos>
+         <size>1 0.5</size><!-- 100% 50% -->
+         <path>./_inc/images/space.png</path>
+         <tile>true</tile>
+         <zIndex>0</zIndex>
+         <color>00ff0055</color>
+         <visible>${testing}</visible>
+      </image>
+      <image name="temp-bottom-screen">
+         <pos>0 0.5</pos>
+         <size>1 0.5</size><!-- 100% 50% -->
+         <path>./_inc/images/space.png</path>
+         <tile>true</tile>
+         <zIndex>0</zIndex>
+         <color>ff000055</color>
+         <visible>${testing}</visible>
+      </image>
+      <!-- End: Testing Elements -->
+      <clock name="clock">
+         <pos>0.0347222 0.0354167</pos><!-- 10 17 -->
+      </clock>
+      <systemstatus name="system-status">
+         <pos>0.9583333 0.0354167</pos><!-- 276 17 -->
+         <entrySpacing>0.0173611</entrySpacing><!-- 5 -->
+      </systemstatus>
+      <image name="
+         border-left-dark,
+         border-right-dark
+         ">
+         <size>0.0034722 1</size><!-- 1 100% -->
+      </image>
+      <image name="
+         border-left-light,
+         border-right-light
+         ">
+         <size>0.0138889 1</size><!-- 4 100% -->
+      </image>
+      <image name="border-left-dark">
+         <pos>0 0</pos><!-- 0 0 -->
+      </image>
+      <image name="border-left-light">
+         <pos>0.0034722 0</pos><!-- 1 0 -->
+      </image>
+      <image name="border-right-light">
+         <pos>0.9965278 0</pos><!-- 287 0 -->
+      </image>
+      <image name="border-right-dark">
+         <pos>1 0</pos><!-- 288 0 -->
+      </image>
+   </view>
+
+   <!--
+   ///
+   System View
+   ///
+   -->
+   <view name="system">
+      <text name="system-name">
+         <pos>0.5 0.625</pos><!-- 50% 300 -->
+         <size>0.625 0.125</size><!-- 180 60 -->
+      </text>
+   </view>
+
+</theme>
