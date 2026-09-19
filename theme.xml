@@ -242,6 +242,17 @@ https://github.com/anthonycaccese/dsi-menu-interpreted-es-de
          <stationary>withinView</stationary>
          <zIndex>12</zIndex>
       </image>
+      <text name="collection-name-grouped">
+         <origin>0.5 0.5</origin>
+         <metadata>customCollectionNameGrouped</metadata>
+         <systemNameSuffix>false</systemNameSuffix>
+         <fontPath>${fontRegular}</fontPath>
+         <color>414141</color>
+         <container>true</container>
+         <containerType>horizontal</containerType>
+         <horizontalAlignment>center</horizontalAlignment>
+         <zIndex>13</zIndex>
+      </text>
       <text name="game-name">
          <origin>0.5 0.5</origin>
          <metadata>name</metadata>

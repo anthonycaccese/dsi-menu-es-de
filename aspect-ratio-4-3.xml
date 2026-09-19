@@ -139,7 +139,7 @@ based on 640x480
          <pos>0.5 0.4791667</pos><!-- 50% 220 -->
          <size>0.928125 0.1979167</size><!-- 594 95 -->
       </image>
-      <text name="game-name">
+      <text name="game-name,collection-name-grouped">
          <pos>0.5 0.3458333</pos><!-- 50% 166 -->
          <size>0.7 0.0416667</size><!-- 448 20 -->
          <fontSize>0.0416667</fontSize><!-- 20 -->
